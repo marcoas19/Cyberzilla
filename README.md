@@ -1,5 +1,7 @@
+# TaTo — Threat Analysis & Tracking Observatory
+
 <p align="center">
-  <img src="docs/assets/tato-banner.png" alt="TaTo — Threat Analysis &amp; Tracking Observatory — by Marco Aguilar. Marco's bird avatar leans on a cybersecurity shield." width="100%" />
+  <img src="./docs/assets/tato-banner.png?raw=true" alt="TaTo — Threat Analysis &amp; Tracking Observatory — by Marco Aguilar. Marco's bird avatar leans on a cybersecurity shield." width="100%" />
 </p>
 
 <p align="center">
@@ -37,8 +39,8 @@ The characters are inspired by my children, **Anthony and Emily**. They give the
     <th align="center" width="50%">Emeni · The determined reviewer</th>
   </tr>
   <tr>
-    <td align="center"><img src="docs/assets/tato.png" alt="Tato, a sky-blue bird with a backward black cap, waving to the user" width="260" /></td>
-    <td align="center"><img src="docs/assets/emeni.png" alt="Emeni, a pink bird with brown eyes and a black biker jacket" width="260" /></td>
+    <td align="center"><img src="./docs/assets/tato.png?raw=true" alt="Tato, a sky-blue bird with a backward black cap, waving to the user" width="260" /></td>
+    <td align="center"><img src="./docs/assets/emeni.png?raw=true" alt="Emeni, a pink bird with brown eyes and a black biker jacket" width="260" /></td>
   </tr>
   <tr>
     <td align="center"><strong>Inspired by Anthony</strong><br />Adventurous, curious, and always ready to discover something.</td>
